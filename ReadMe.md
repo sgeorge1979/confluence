@@ -67,3 +67,4 @@ This application is a React + TypeScript web app that connects to a GitHub repos
 3. Review preview + revision history + commit history.
 4. (Optional) Login to access repository controls and creation actions.
 5. Create files/folders in GitHub and validate via browser/history.
+6. Testing
